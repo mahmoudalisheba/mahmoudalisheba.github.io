@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- DRAFT. Replace mahmoudalisheba.github.io and the dates when published. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://mahmoudalisheba.github.io/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mahmoudalisheba.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahmoudalisheba.github.io/en/"/></url>
+  <url><loc>https://mahmoudalisheba.github.io/en/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mahmoudalisheba.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahmoudalisheba.github.io/en/"/></url>
+</urlset>
