@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Mahmoud Ali Sheba | Cinematographer and Screenwriter | محمود علي شيبة</title>
+<meta name="description" content="Mahmoud Ali Sheba (محمود علي شيبة), Egyptian cinematographer and screenwriter from Ismailia and student at the Higher Institute of Cinema in Alexandria. First place, screenplay competition, VS-FILM 2026, for Guardian of Memory.">
+<link rel="canonical" href="https://mahmoudalisheba.github.io/en/">
+<link rel="alternate" hreflang="ar" href="https://mahmoudalisheba.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://mahmoudalisheba.github.io/#person",
+  "name": "محمود علي شيبة",
+  "alternateName": ["محمود علي شيبه", "Mahmoud Ali Sheba", "Mahmoud Sheba", "Mahmoud Ali Shiba"],
+  "url": "https://mahmoudalisheba.github.io/",
+  "image": "https://mahmoudalisheba.github.io/photo.jpg",
+  "jobTitle": ["مصور سينمائي", "كاتب سيناريو", "Cinematographer", "Screenwriter"],
+  "description": "Egyptian cinematographer and screenwriter from Ismailia, student at the Higher Institute of Cinema in Alexandria. First place, screenplay competition, VS-FILM 2026, for Guardian of Memory (حارس الذاكرة).",
+  "nationality": {"@type": "Country", "name": "Egypt"},
+  "hometown": {"@type": "Place", "name": "Ismailia, Egypt"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "المعهد العالي للسينما بالإسكندرية (Higher Institute of Cinema, Alexandria)"},
+  "award": "First place, screenplay competition, 3rd VS-FILM short film festival, Suez, 2026",
+  "email": "mahmoudsheba1998@gmail.com",
+  "sameAs": [
+    "https://www.facebook.com/DOP.mahmoudsheba"
+  ]
+}
+</script>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;max-width:720px;margin:0 auto;padding:24px 18px;line-height:1.75;color:#1c1c1e;background:#fafafa}
+header{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+header img,.portrait{width:160px;height:160px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+h1{margin:0;font-size:2rem}h2{margin-top:2rem;border-bottom:2px solid #ddd;padding-bottom:4px;font-size:1.3rem}
+.role{margin:4px 0 0;color:#555;font-size:1.1rem}a{color:#0b57d0}li{margin:6px 0}
+</style>
+</head>
+<body>
+<header><img class="portrait" src="../photo.jpg" alt="Mahmoud Ali Sheba"><div><h1>Mahmoud Ali Sheba</h1>
+<p class="role">Cinematographer and screenwriter. Also written Mahmoud Ali Shiba. Arabic: محمود علي شيبة / محمود علي شيبه.</p></div></header>
+
+<h2>About</h2>
+<p>Mahmoud Ali Sheba is an Egyptian cinematographer and screenwriter from Ismailia. He is a student at the Higher Institute of Cinema in Alexandria. He first studied surveying engineering, then moved into cinematography and has worked in it professionally since 2015. According to Sada El Balad, he has shot coverage of the Africa Cup of Nations in 2019, 2023 and 2024, and several national project openings.</p>
+<p>In October 2026 he won first place in the screenplay competition at the third VS-FILM short film festival in Suez, for the screenplay «حارس الذاكرة» (Guardian of Memory).</p>
+
+<h2>Award</h2>
+<p><strong>First place, screenplay competition, VS-FILM (3rd edition, Suez, 2026)</strong>, for «حارس الذاكرة».</p>
+<h3>Other recognition (as reported by Sada El Balad)</h3>
+<ul>
+  <li>"Influential content creator in society" award from the International Association for the Child (الجمعية الدولية للطفل).</li>
+  <li>An encouragement prize for his work on the film «الرهان» (Le Pari), which won best film at a festival in Delhi, India.</li>
+  <li>Participation in the Smart African festival in Nigeria.</li>
+</ul>
+<p><a href="https://www.sadaelballad.com/2026/11/2015-vs-films.html">Source: Sada El Balad</a></p>
+<h3>Press</h3>
+<ul>
+  <li><a href="https://www.almasryalyoum.com/news/details/4398017">Al-Masry Al-Youm</a></li>
+  <li><a href="https://www.sadaelballad.com/2026/11/2015-vs-films.html">Sada El Balad profile</a></li>
+  <li><a href="https://darelhilal.com/News/3335775.aspx">darelhilal.com</a></li>
+  <li><a href="https://www.maasrawy.com/2026/11/vs-films.html">maasrawy.com</a></li>
+  <li><a href="https://www.albawabhnews.com/5430376">albawabhnews.com</a></li>
+  <li><a href="https://www.khtahmar.com/631418">khtahmar.com</a></li>
+  <li><a href="https://www.alnahar.news/84155">alnahar.news</a></li>
+  <li><a href="https://www.alexgate.com/art/5028099.html">alexgate.com</a></li>
+  <li><a href="https://www.elbalad.news/7163072">elbalad.news</a></li>
+</ul>
+
+<h2>Credits</h2>
+<ul>
+  <li>2026: <a href="https://www.youtube.com/watch?v=Hgu79MFfxAY">Nadine Alabyad, "Tayeb Leh" (music video)</a>, Director and DOP</li>
+  <li>2021: <a href="https://www.youtube.com/watch?v=y-Bsfc_5dB4">"Le Pari" (الرهان), short film</a>, camera operator (credited as "Shiba")</li>
+  <li>2020: <a href="https://www.youtube.com/watch?v=1wMAjtA9Dis">"Ismaily 90s Generation", documentary</a>, director of photography</li>
+</ul>
+
+<h2>Production company</h2>
+<p>Production company Instagram: <a href="https://www.instagram.com/m4_prodution/">@m4_prodution</a></p>
+
+<h2>Contact</h2>
+<p>Email: <a href="mailto:mahmoudsheba1998@gmail.com">mahmoudsheba1998@gmail.com</a>. Facebook: <a href="https://www.facebook.com/DOP.mahmoudsheba">Mahmoud Ali Sheba</a>.</p>
+</body>
+</html>
